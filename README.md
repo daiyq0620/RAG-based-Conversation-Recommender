@@ -1,5 +1,7 @@
 
-# Conversational Recommendation — What & Why
+# Conversational Recommendation 
+
+## What & Why
 
 This repository provides a compact, reproducible implementation of a Retrieval-Augmented Generation (RAG) pipeline built around product reviews. It demonstrates how to turn a corpus of reviews into a searchable semantic index, retrieve relevant evidence for a user query, and condition a generative model on that evidence to produce grounded answers.
 
